@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tulipresolveagency.online/sitemap.xml

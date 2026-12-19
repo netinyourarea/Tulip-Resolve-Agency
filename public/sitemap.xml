@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace tulipresolveagency.online with the verified public host before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://tulipresolveagency.online/</loc></url>
+  <url><loc>https://tulipresolveagency.online/about</loc></url>
+  <url><loc>https://tulipresolveagency.online/contact</loc></url>
+  <url><loc>https://tulipresolveagency.online/privacy</loc></url>
+  <url><loc>https://tulipresolveagency.online/terms</loc></url>
+  <url><loc>https://tulipresolveagency.online/disclaimer</loc></url>
+</urlset>
